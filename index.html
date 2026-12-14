@@ -1,2 +1,116 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Scatola.io — professional packaging CAD, currently in development."><title>Scatola.io — Packaging CAD</title><style>
-:root{color-scheme:dark;--ink:#eeeae0;--muted:#a3aaa9;--accent:#e8a65d}*{box-sizing:border-box}body{margin:0;background:#151b20;color:var(--ink);font:16px/1.65 system-ui,sans-serif}main,header,footer{max-width:1200px;margin:auto;padding:32px clamp(24px,6vw,80px)}header,footer{display:flex;justify-content:space-between;align-items:center;gap:20px}header strong{font-size:26px;letter-spacing:-1.5px}em{color:var(--accent);font-style:normal}button{background:none;color:inherit;border:1px solid #536069;padding:8px 14px;border-radius:4px;cursor:pointer}main{min-height:75vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px}h1{font-size:clamp(44px,6vw,84px);line-height:1.04;letter-spacing:-.065em;margin:24px 0}p{color:var(--muted);max-width:48ch}.eyebrow{font:12px monospace;letter-spacing:.18em;color:var(--accent)}.drawing{width:100%;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:24px 24px;border:1px solid #ffffff20}footer{border-top:1px solid #ffffff20;color:var(--muted);font-size:12px}@media(max-width:760px){main{grid-template-columns:1fr;gap:24px}footer{flex-wrap:wrap}}[hidden]{display:none!important}</style></head><body><header><strong>scatola<em>.io</em></strong><button id="language" type="button" aria-label="Cambia lingua / Change language">IT</button></header><main><section><div lang="en" id="en"><span class="eyebrow">IN DEVELOPMENT / 01</span><h1>From a line<br>to a <em>box.</em></h1><p>A professional CAD application for packaging design. Parametric structures, sheet layouts and die-cut preparation. Designed for macOS, Apple Silicon and Intel.</p><p>Currently in development. Not yet available for download.</p></div><div lang="it" id="it" hidden><span class="eyebrow">IN SVILUPPO / 01</span><h1>Da una linea<br>a una <em>scatola.</em></h1><p>Un CAD professionale per la cartotecnica. Strutture parametriche, impianti e preparazione delle fustelle. Pensato per macOS, Apple Silicon e Intel.</p><p>Attualmente in sviluppo. Non ancora disponibile per il download.</p></div></section><svg class="drawing" viewBox="0 0 480 420" role="img" aria-label="Illustrative carton dieline"><g fill="none" stroke="#e8a65d" stroke-width="1.7" stroke-linejoin="round"><path d="M40 145 L62 120 H95 V85 L110 62 H185 L200 85 V120 H265 V85 L280 62 H355 L370 85 V120 H435 V280 H370 V315 L355 338 H280 L265 315 V280 H200 V315 L185 338 H110 L95 315 V280 H62 L40 255 Z"/><g stroke="#8caaa9" stroke-dasharray="6 5"><path d="M95 120 V280 M200 120 V280 M265 120 V280 M370 120 V280 M95 120 H200 M265 120 H370 M95 280 H200 M265 280 H370"/></g><g stroke="#73838b" stroke-width=".8"><path d="M95 48 H200 M95 42 V54 M200 42 V54 M450 120 V280 M444 120 H456 M444 280 H456"/></g></g><g fill="#a3aaa9" font-family="monospace" font-size="10"><text x="110" y="39">W / VARIABLE</text><text x="24" y="394">01 — CONCEPT DIELINE</text></g></svg></main><footer><span>© 2026 Scatola.io</span><span>Packaging design · macOS</span></footer><script>const b=document.getElementById('language');b.addEventListener('click',()=>{const it=document.documentElement.lang==='en';document.documentElement.lang=it?'it':'en';document.getElementById('en').hidden=it;document.getElementById('it').hidden=!it;b.textContent=it?'EN':'IT';});</script></body></html>
+:root{color-scheme:dark;--ink:#eeeae0;--muted:#a3aaa9;--accent:#e8a65d}*{box-sizing:border-box}body{margin:0;background:#151b20;color:var(--ink);font:16px/1.65 system-ui,sans-serif}main,header,footer{max-width:1200px;margin:auto;padding:32px clamp(24px,6vw,80px)}header,footer{display:flex;justify-content:space-between;align-items:center;gap:20px}header strong{font-size:26px;letter-spacing:-1.5px}em{color:var(--accent);font-style:normal}button{background:none;color:inherit;border:1px solid #536069;padding:8px 14px;border-radius:4px;cursor:pointer}main{min-height:75vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px}h1{font-size:clamp(44px,6vw,84px);line-height:1.04;letter-spacing:-.065em;margin:24px 0}p{color:var(--muted);max-width:48ch}.eyebrow{font:12px monospace;letter-spacing:.18em;color:var(--accent)}.drawing{width:100%;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:24px 24px;border:1px solid #ffffff20}footer{border-top:1px solid #ffffff20;color:var(--muted);font-size:12px}@media(max-width:760px){main{grid-template-columns:1fr;gap:24px}footer{flex-wrap:wrap}}[hidden]{display:none!important}</style></head><body><header><strong>scatola<em>.io</em></strong><button id="language" type="button" aria-label="Cambia lingua / Change language">IT</button></header><main><section><div lang="en" id="en"><span class="eyebrow">IN DEVELOPMENT / 01</span><h1>From a line<br>to a <em>box.</em></h1><p>A professional CAD application for packaging design. Parametric structures, sheet layouts and die-cut preparation. Designed for macOS, Apple Silicon and Intel.</p><p>Currently in development. Not yet available for download.</p></div><div lang="it" id="it" hidden><span class="eyebrow">IN SVILUPPO / 01</span><h1>Da una linea<br>a una <em>scatola.</em></h1><p>Un CAD professionale per la cartotecnica. Strutture parametriche, impianti e preparazione delle fustelle. Pensato per macOS, Apple Silicon e Intel.</p><p>Attualmente in sviluppo. Non ancora disponibile per il download.</p></div></section><svg class="drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1040" role="img" aria-labelledby="drawing-title drawing-desc">
+<title id="drawing-title">Carton dieline / Sviluppo astuccio</title><desc id="drawing-desc">Vector paths from the supplied drawing. Orange cuts, blue-grey creases. B, P and H are indicative dimensions, assuming the PDF is at 1:1 scale.</desc>
+<g fill="none" stroke="#e8a65d" stroke-width="2.8" stroke-linejoin="round">
+<path d="M585.354 253.701 L585.354 255.118"/>
+<path d="M775.276 253.701 L775.276 255.118"/>
+<path d="M585.354 253.701 L585.354 71.575 L611.575 71.575 C612.753 71.579 613.697 72.523 613.701 73.701 L613.701 85.039"/>
+<path d="M585.354 71.575 L585.354 71.575"/>
+<path d="M586.816 71.575 C587.589 53.232 598.105 36.765 614.420 28.346"/>
+<path d="M585.354 71.575 L585.354 71.575"/>
+<path d="M775.276 253.701 L775.276 71.575 L749.055 71.575 C747.877 71.579 746.933 72.523 746.929 73.701 L746.929 85.039"/>
+<path d="M775.276 71.575 L775.276 71.575"/>
+<path d="M773.814 71.575 C773.041 53.232 762.525 36.765 746.210 28.346 L614.420 28.346"/>
+<path d="M402.803 255.118 L401.102 255.118"/>
+<path d="M402.803 255.118 L402.803 240.945 L408.472 235.276 L426.322 168.661 L574.016 168.661"/>
+<path d="M585.354 255.118 L578.268 248.031 L574.016 168.661"/>
+<path d="M957.543 255.118 L957.543 240.945 L951.874 235.276 L934.025 168.661 L784.630 168.661"/>
+<path d="M775.276 255.118 L782.362 248.031 L784.630 168.661"/>
+<path d="M357.365 865.784 L333.171 889.979"/>
+<path d="M308.976 914.173 L306.142 914.173"/>
+<path d="M304.724 914.173 L304.724 928.346 L277.795 955.276"/>
+<path d="M279.213 955.276 L279.213 955.276"/>
+<path d="M211.181 822.047 L211.181 822.047 L220.394 955.276 L277.795 955.276"/>
+<path d="M401.102 822.047 C399.578 822.047 398.119 822.661 397.052 823.749 L380.557 840.588 L392.598 852.629 L392.598 955.276"/>
+<path d="M308.976 914.173 L350.079 955.276 L392.598 955.276"/>
+<path d="M731.538 865.784 L707.344 889.979"/>
+<path d="M683.150 914.173 L680.315 914.173"/>
+<path d="M678.898 914.173 L678.898 928.346 L651.968 955.276"/>
+<path d="M653.386 955.276 L653.386 955.276"/>
+<path d="M585.354 822.047 L585.354 822.047 L594.567 955.276 L651.968 955.276"/>
+<path d="M775.276 822.047 C773.751 822.047 772.292 822.661 771.226 823.749 L754.730 840.588 L766.772 852.629 L766.772 955.276"/>
+<path d="M683.150 914.173 L724.252 955.276 L766.772 955.276"/>
+<path d="M401.102 822.047 C403.923 822.053 406.296 824.103 406.712 826.893 L419.528 914.173"/>
+<path d="M585.354 822.047 L585.354 822.047 L493.228 914.173 L419.528 914.173"/>
+<path d="M775.276 822.047 C778.096 822.053 780.469 824.103 780.885 826.893 L793.701 914.173"/>
+<path d="M957.543 822.047 L957.543 822.047 L865.417 914.173 L793.701 914.173"/>
+<path d="M211.181 822.047 L211.181 822.047 L111.968 722.835"/>
+<path d="M177.165 788.031 L177.165 788.031"/>
+<path d="M211.181 255.118 L180.000 263.473"/>
+<path d="M180.000 263.473 L180.000 518.740"/>
+<path d="M957.543 822.047 L957.543 255.118"/>
+<path d="M306.142 914.173 L304.724 914.173"/>
+<path d="M680.315 914.173 L678.898 914.173"/>
+<path d="M401.102 255.118 L211.181 255.118"/>
+<path d="M860.315 756.850 C860.300 761.563 856.523 765.339 851.811 765.354 L698.740 765.354 C694.028 765.339 690.251 761.563 690.236 756.850 L690.236 640.630 C690.251 635.918 694.028 632.141 698.740 632.126 L851.811 632.126 C856.523 632.141 860.300 635.918 860.315 640.630 L860.315 756.850"/>
+<path d="M622.205 671.811 C622.190 676.523 618.413 680.300 613.701 680.315 L557.008 680.315 C552.296 680.300 548.519 676.523 548.504 671.811"/>
+<path d="M548.504 462.047 C548.519 457.335 552.296 453.558 557.008 453.543 L613.701 453.543 C618.413 453.558 622.190 457.335 622.205 462.047"/>
+<path d="M585.354 666.142 L585.354 637.795"/>
+<path d="M585.354 609.449 L585.354 581.102"/>
+<path d="M585.354 552.756 L585.354 524.409"/>
+<path d="M585.354 496.063 L585.354 467.717"/>
+<path d="M111.968 722.835 L79.370 722.835 L28.346 722.835 L28.346 518.740 L79.370 518.740"/>
+<path d="M79.370 549.921 L79.370 578.268"/>
+<path d="M79.370 606.614 L79.370 634.961"/>
+<path d="M79.370 663.307 L79.370 691.654"/>
+<path d="M109.134 691.654 L109.134 663.307"/>
+<path d="M109.134 634.961 L109.134 606.614"/>
+<path d="M109.134 578.268 L109.134 549.921"/>
+<path d="M180.000 518.740 L180.000 518.740 L79.370 518.740"/>
+<path d="M180.000 555.591 L180.000 583.937"/>
+<path d="M180.000 612.283 L180.000 640.630"/>
+<path d="M180.000 668.976 L180.000 697.323"/>
+<path d="M180.000 725.669 L180.000 754.016"/>
+</g>
+<g fill="none" stroke="#8caaa9" stroke-width="2.8" stroke-linejoin="round">
+<path d="M381.560 841.590 L357.365 865.784"/>
+<path d="M333.171 889.979 L308.976 914.173"/>
+<path d="M755.733 841.590 L731.538 865.784"/>
+<path d="M707.344 889.979 L683.150 914.173"/>
+<path d="M775.276 822.047 L775.276 765.354"/>
+<path d="M585.354 680.315 L585.354 666.142"/>
+<path d="M585.354 637.795 L585.354 609.449"/>
+<path d="M585.354 581.102 L585.354 552.756"/>
+<path d="M585.354 524.409 L585.354 496.063"/>
+<path d="M585.354 467.717 L585.354 453.543"/>
+<path d="M79.370 518.740 L79.370 549.921"/>
+<path d="M79.370 578.268 L79.370 606.614"/>
+<path d="M79.370 634.961 L79.370 663.307"/>
+<path d="M79.370 691.654 L79.370 722.835"/>
+<path d="M109.134 722.835 L109.134 691.654"/>
+<path d="M109.134 663.307 L109.134 634.961"/>
+<path d="M109.134 606.614 L109.134 578.268"/>
+<path d="M109.134 549.921 L109.134 518.740"/>
+<path d="M180.000 518.740 L180.000 555.591"/>
+<path d="M180.000 583.937 L180.000 612.283"/>
+<path d="M180.000 640.630 L180.000 668.976"/>
+<path d="M180.000 697.323 L180.000 725.669"/>
+<path d="M180.000 754.016 L180.000 790.866"/>
+</g>
+<g fill="none" stroke="#8caaa9" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="12 9">
+<path d="M585.354 253.701 L775.276 253.701"/>
+<path d="M746.929 73.701 L613.701 73.701"/>
+<path d="M585.354 255.118 L402.803 255.118"/>
+<path d="M775.276 255.118 L957.543 255.118"/>
+<path d="M211.181 822.047 L401.102 822.047"/>
+<path d="M585.354 822.047 L775.276 822.047"/>
+<path d="M401.102 822.047 L585.354 822.047"/>
+<path d="M775.276 822.047 L957.543 822.047"/>
+<path d="M211.181 822.047 L211.181 255.118"/>
+<path d="M401.102 822.047 L401.102 255.118"/>
+<path d="M585.354 822.047 L585.354 680.315"/>
+<path d="M548.504 671.811 L548.504 462.047"/>
+<path d="M622.205 462.047 L622.205 671.811"/>
+<path d="M585.354 453.543 L585.354 255.118"/>
+<path d="M775.276 632.126 L775.276 255.118"/>
+</g>
+<g fill="none" stroke="#73838b" stroke-width="1.7">
+<path d="M211.18 130 H401.10 H585.35 M211.18 117 V143 M401.10 117 V143 M585.35 117 V143 M211.18 143 V243 M401.10 143 V243 M585.35 143 V243"/>
+<path d="M1000 255.12 V822.05 M987 255.12 H1013 M987 822.05 H1013 M966 255.12 H987 M966 822.05 H987"/>
+</g><g fill="#a3aaa9" font-family="monospace" font-size="25" text-anchor="middle">
+<text x="306.14" y="111">B ≈ 67 mm</text><text x="493.225" y="111">P ≈ 65 mm</text>
+<text transform="translate(1031 538.585) rotate(-90)">H ≈ 200 mm</text></g>
+<g fill="#a3aaa9" font-family="monospace" font-size="21">
+<text x="28" y="995">01 — CARTON DIELINE / SVILUPPO ASTUCCIO</text>
+<text x="28" y="1022" font-size="18">Assumed scale / Scala ipotizzata: 1:1 · Quote indicative</text></g>
+</svg></main><footer><span>© 2026 Scatola.io</span><span>Packaging design · macOS</span></footer><script>const b=document.getElementById('language');b.addEventListener('click',()=>{const it=document.documentElement.lang==='en';document.documentElement.lang=it?'it':'en';document.getElementById('en').hidden=it;document.getElementById('it').hidden=!it;b.textContent=it?'EN':'IT';});</script></body></html>
